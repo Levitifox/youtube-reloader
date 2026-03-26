@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Jump to Timestamp (Reload)",
+  "version": "1.2.0",
+  "description": "Adds a menu item to YouTube player's context menu to reload the current tab with the current timestamp.",
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
